@@ -1,0 +1,7 @@
+Final SVM Model Results
+=======================
+Accuracy: 0.7273
+Precision: 0.5938
+Recall: 0.7037
+Best Parameters: {'classifier__C': 0.01, 'classifier__class_weight': 'balanced'}
+Best CV Recall: 0.7058
